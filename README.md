@@ -1,3 +1,7 @@
+[![make.fun](https://make.fun/badge/u-shino-pitch-a-game-in-one-line-a0014c57.svg)](https://make.fun/bounty/u-shino-pitch-a-game-in-one-line-a0014c57)
+[![rank](https://make.fun/badge/u-shino-pitch-a-game-in-one-line-a0014c57/kikaymalla93-bot/rootbound/rank.svg)](https://make.fun/bounty/u-shino-pitch-a-game-in-one-line-a0014c57)
+[![reward](https://make.fun/badge/u-shino-pitch-a-game-in-one-line-a0014c57/kikaymalla93-bot/rootbound/reward.svg)](https://make.fun/bounty/u-shino-pitch-a-game-in-one-line-a0014c57)
+
 # ROOTBOUND — Pitch a Game in One Line
 
 Entry for the make.fun bounty
